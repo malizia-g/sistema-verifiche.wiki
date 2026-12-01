@@ -7,19 +7,30 @@ Unità didattiche: lezione (artefatto), lavoro in laboratorio, verifica e prepar
 Docker: immagini e container (run, ps, stop, rm, -p), Dockerfile (strati, cache, build), docker compose con API Flask e MySQL (rete, volume, healthcheck). Contesto a scelta dello studente; quaderno con domande ● ◆ ★.
 
 - **Piano:** 5 ore · 4 ore a settimana · dal 2027-01-07 · checkpoint nessuno · verifica 2027-01-14
-- **Lezione:** [artefatto (esercitazione guidata)](https://claude.ai/artifact/5sx3a29uY73zgetvFNDB72)
-- **Processo:** [registro del processo](https://docs.google.com/spreadsheets/d/1TQtCZYwSEiQGUcxcBc4aHWxNic2281-i9Yd2hLHS65w/edit)
-- **Verifica:** 06.1 Docker · [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1rJteaDVOx4Afy5kkiKkFgMTbsD01nm7vIbCahAvCbbQ) · [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1rJteaDVOx4Afy5kkiKkFgMTbsD01nm7vIbCahAvCbbQ) · [preparazione](https://malizia-g.github.io/sistema-verifiche/docs/prepara.html?p=docker-5F) · [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=06.1%20Docker%20%C2%B7%205F)
-- **Classroom:** [📋 esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1) · [📋 verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1)
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/5sx3a29uY73zgetvFNDB72) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1TQtCZYwSEiQGUcxcBc4aHWxNic2281-i9Yd2hLHS65w/edit)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1rJteaDVOx4Afy5kkiKkFgMTbsD01nm7vIbCahAvCbbQ/edit) · 🎛 [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1rJteaDVOx4Afy5kkiKkFgMTbsD01nm7vIbCahAvCbbQ)
+- **Studenti:** 06.1 Docker · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1rJteaDVOx4Afy5kkiKkFgMTbsD01nm7vIbCahAvCbbQ) · 📝 [preparazione](https://malizia-g.github.io/sistema-verifiche/docs/prepara.html?p=docker-5F) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=06.1%20Docker%20%C2%B7%205F)
+- **Classroom:** 📋 [testo esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1) · 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1)
 - **Note:** Versione di prova del flusso crea-uda. Voto di processo + verifica online a livelli. Cartella Classroom da aggiungere (campo carta).
+
+## Dati e vettori in Angular · 4F
+
+Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
+
+- **Piano:** dal 2026-11-17 · checkpoint S4 24/11
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit#gid=484723968) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1ZjqrRBx6pa7TR2OseGrou0G6J7vi3LvDkqUu6a3UiiOVOW54bYaDUa6x_1MFBwbsMBK2QsTa)
+- **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit)
+- **Verifica:** da creare (dopo la revisione)
+- **Note:** Primo esempio del flusso in tre fasi: UDA → documento di revisione → artefatti. Un solo foglio correzioni (schede processo, criteri processo, griglia; le schede della verifica online si aggiungono quando la si crea). Verifica non ancora creata.
 
 ## Ripassone Angular e Git · 5F
 
 Ripasso full-stack: Codespace con MySQL, API Flask, Angular (servizi, signal, routing, carrello), Git con branch backend/frontend, merge e tag. Contesto a scelta dello studente; quaderno con domande ● ◆ ★.
 
 - **Piano:** 26 ore · 8 ore a settimana · dal 2026-11-16 · checkpoint S4 mercoledì 25/11
-- **Lezione:** [artefatto (esercitazione guidata)](https://claude.ai/artifact/Fxzio4gyRzWhM6QX3TEPvB)
-- **Processo:** [registro del processo](https://docs.google.com/spreadsheets/d/1satG-F8mukQqfO_a91u-SKlnr74a9vYGGbmqmbEy0v4/edit) · [cartella Classroom](https://drive.google.com/drive/folders/1aSLH5Ptzd5vhcwNJiozH4xUe_N0uDQSQ9O861kgtKuGQhO8ZxUHAEEio1GaCG7uevxjosia-)
-- **Verifica:** Ripassone full-stack 5F · [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0) · [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0) · [preparazione](https://malizia-g.github.io/sistema-verifiche/docs/prepara.html?p=ripassone-5F) · [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=Ripassone%20full-stack%205F%20%C2%B7%205F)
-- **Classroom:** [📋 esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1) · [📋 verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1)
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/Fxzio4gyRzWhM6QX3TEPvB) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1satG-F8mukQqfO_a91u-SKlnr74a9vYGGbmqmbEy0v4/edit) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1aSLH5Ptzd5vhcwNJiozH4xUe_N0uDQSQ9O861kgtKuGQhO8ZxUHAEEio1GaCG7uevxjosia-)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0/edit) · 🎛 [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0)
+- **Studenti:** Ripassone full-stack 5F · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0) · 📝 [preparazione](https://malizia-g.github.io/sistema-verifiche/docs/prepara.html?p=ripassone-5F) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=Ripassone%20full-stack%205F%20%C2%B7%205F)
+- **Classroom:** 📋 [testo esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1) · 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1)
 - **Note:** Voto di processo (registro del processo) + verifica scritta a livelli.
