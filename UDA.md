@@ -18,7 +18,7 @@ Docker: immagini e container (run, ps, stop, rm, -p), Dockerfile (strati, cache,
 Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
 
 - **Piano:** dal 2026-11-17 · checkpoint S4 24/11
-- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit#gid=484723968) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1ZjqrRBx6pa7TR2OseGrou0G6J7vi3LvDkqUu6a3UiiOVOW54bYaDUa6x_1MFBwbsMBK2QsTa)
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit#gid=484723968) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1pcTMslLz7tqp0xRFxmb7ykT9qkf_3slp4K2NVZJfTWy9g4iui0lMparyFhyIbxRZ8IJ75m5f)
 - **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
 - **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit)
 - **Verifica:** da creare (dopo la revisione)
