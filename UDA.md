@@ -13,6 +13,16 @@ Docker: immagini e container (run, ps, stop, rm, -p), Dockerfile (strati, cache,
 - **Classroom:** 📋 [testo esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1) · 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=06.1%20Docker&c=5F&p=docker-5F&data=2027-01-14&min=60&livelli=1&aiuto=1)
 - **Note:** Versione di prova del flusso crea-uda. Voto di processo + verifica online a livelli. Cartella Classroom da aggiungere (campo carta).
 
+## Codespace e componenti · 4E
+
+Angular 22 dal progetto vuoto al primo albero di componenti: Codespace o StackBlitz, `ng new` e `ng serve`, `index.html` e `<app-root>`, `ng g c`, decoratore e `imports`, interpolazione `{{ }}`, stile incapsulato, albero di 4 componenti (esercizio finale S7). Quaderno con domande ● ◆ ★.
+
+- **Piano:** 8 ore · dal 2026-11-24
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/SdvFfswv8mGLpVPPbvmrRW) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1rniAgNbPsGgWBJfaBSIKQ--zjhcdpJMPg8V0U1FIWcE/edit#gid=0) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1Db8mQOmhqXhDcnykBkiOdgY-ye3bsT5PlSjPTx69DamXyNBWvIPd3sS1StaN0RT4jnyabgp6)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1rniAgNbPsGgWBJfaBSIKQ--zjhcdpJMPg8V0U1FIWcE/edit)
+- **Verifica:** nessuna (solo voto di processo)
+- **Note:** Lezioni 0.0.0.1 e 0.0.1 + esercitazione 00.1.2. Nessuna verifica online: voto di processo (registro del processo) + esercizio finale S7 + test 00.1.1 su Moduli Google.
+
 ## Dati e vettori in Angular · 4F
 
 Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
