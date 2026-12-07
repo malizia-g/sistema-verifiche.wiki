@@ -27,12 +27,13 @@ Angular 22 dal progetto vuoto al primo albero di componenti: Codespace o StackBl
 
 Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
 
-- **Piano:** dal 2026-11-17 · checkpoint S4 24/11
+- **Piano:** dal 2026-11-17 · checkpoint S4 24/11 · verifica 2026-12-09
 - **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit#gid=484723968) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/1pcTMslLz7tqp0xRFxmb7ykT9qkf_3slp4K2NVZJfTWy9g4iui0lMparyFhyIbxRZ8IJ75m5f)
 - **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
-- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit)
-- **Verifica:** da creare (dopo la revisione)
-- **Note:** Primo esempio del flusso in tre fasi: UDA → documento di revisione → artefatti. Un solo foglio correzioni (schede processo, criteri processo, griglia; le schede della verifica online si aggiungono quando la si crea). Verifica non ancora creata.
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit) · 🎛 [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E)
+- **Studenti:** 02.4 Dati e vettori in Angular · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204F)
+- **Classroom:** 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=02.4%20Dati%20e%20vettori%20in%20Angular&c=4F&data=2026-12-09&min=70&livelli=1&aiuto=1)
+- **Note:** Primo esempio del flusso in tre fasi: UDA → documento di revisione → artefatti. Un solo foglio correzioni (schede processo, criteri processo, griglia + schede della verifica online, create il 7/12). Verifica di 70 minuti il 9/12; preparazione ancora da fare.
 
 ## Ripassone Angular e Git · 5F
 
