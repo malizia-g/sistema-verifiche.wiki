@@ -29,6 +29,18 @@ Angular 22 dal progetto vuoto al primo albero di componenti: Codespace o StackBl
 
 ## 4F
 
+### 4F · Sistemi e reti
+
+#### Ethernet e ARP · 4F
+
+Packet Tracer, sempre nella stessa rete (router escluso): prima rete e ping, incapsulamento, esadecimale e MAC, frame Ethernet, hub e switch, tabella MAC, switch in cascata, ARP. Prima la pratica, poi la spiegazione. Contesto a scelta dello studente; quaderno con domande ● ◆ ★.
+
+- **Piano:** 12 ore · 4 ore a settimana · dal 2026-12-15 · checkpoint S0–S2 giovedì 7/1 (voto a sé, peso 20%) · verifica 2027-01-20
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/EEyvEgMXZUu43TwxGLjgju) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1ur0K5KK00eRFllcYl_5x-MbZEzOEW-zt6OQlpjsvmPU/edit#gid=833245219)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1ur0K5KK00eRFllcYl_5x-MbZEzOEW-zt6OQlpjsvmPU/edit)
+- **Verifica:** da creare (dopo la revisione)
+- **Note:** Voto di processo + checkpoint + verifica: teoria online 15 punti, pratica in Packet Tracer 15 punti con screenshot in un documento Google. Cartella Classroom da aggiungere (campo carta).
+
 ### 4F · TPSI
 
 #### Dati e vettori in Angular · 4F

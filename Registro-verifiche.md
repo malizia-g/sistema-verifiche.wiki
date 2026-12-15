@@ -14,6 +14,7 @@ Colonne: **Docente** (📊 foglio correzioni, 🎛 pannello, 🔍 revisione) · 
 - [4E](#4e)
   - [TPSI](#4e--tpsi)
 - [4F](#4f)
+  - [Sistemi e reti](#4f--sistemi-e-reti)
   - [TPSI](#4f--tpsi)
 - [5F](#5f)
   - [TPSI](#5f--tpsi)
@@ -28,6 +29,12 @@ Colonne: **Docente** (📊 foglio correzioni, 🎛 pannello, 🔍 revisione) · 
 | da definire | 02.4 Dati e vettori in Angular *(verifica della 4F)* | • 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit)<br>• 📊 [foglio verifica (4F)](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit)<br>• 🎛 [pannello verifica (4F)](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E)<br>• 🔍 [revisione esercizi e verifica](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit) | • ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E)<br>• 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204E) | • 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=02.4%20Dati%20e%20vettori%20in%20Angular&c=4E&min=70&livelli=1&aiuto=1) | • 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb)<br>• 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit#gid=0) |
 
 ## 4F
+
+### 4F · Sistemi e reti
+
+| Data | Verifica | Docente | Studenti | Classroom | Lezione |
+|---|---|---|---|---|---|
+| 2027-01-20 | Ethernet e ARP *(verifica da creare)* | • 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1ur0K5KK00eRFllcYl_5x-MbZEzOEW-zt6OQlpjsvmPU/edit) | — | — | • 🧪 [esercitazione](https://claude.ai/artifact/EEyvEgMXZUu43TwxGLjgju)<br>• 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1ur0K5KK00eRFllcYl_5x-MbZEzOEW-zt6OQlpjsvmPU/edit#gid=833245219) |
 
 ### 4F · TPSI
 
