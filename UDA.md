@@ -12,10 +12,10 @@ Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e 
 
 - **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit#gid=0)
 - **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
-- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit) · 📊 [foglio verifica (4F)](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit) · 🎛 [pannello verifica (4F)](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E)
-- **Studenti:** 02.4 Dati e vettori in Angular · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204E)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit) · 🎛 [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s)
+- **Studenti:** 02.4 Dati e vettori in Angular · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204E)
 - **Classroom:** 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=02.4%20Dati%20e%20vettori%20in%20Angular&c=4E&min=70&livelli=1&aiuto=1)
-- **Note:** Copia dell'UDA della 4F: stesso artefatto, stessa verifica, stesso documento di revisione. Nuovo solo il foglio con il registro del processo della 4E. Date e cartella Classroom da aggiungere.
+- **Note:** Copia dell'UDA della 4F: stesso artefatto, stesso documento di revisione, stesse domande della verifica. Foglio, registro del processo e codici sono della 4E. Date e cartella Classroom da aggiungere.
 
 #### Codespace e componenti · 4E
 
