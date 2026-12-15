@@ -45,3 +45,14 @@ Ripasso full-stack: Codespace con MySQL, API Flask, Angular (servizi, signal, ro
 - **Studenti:** Ripassone full-stack 5F · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=15y0amo-Edb0D2ahV-2k3r6Y2knAXxKzNEMk1T2Vn2Q0) · 📝 [preparazione](https://malizia-g.github.io/sistema-verifiche/docs/prepara.html?p=ripassone-5F) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=Ripassone%20full-stack%205F%20%C2%B7%205F)
 - **Classroom:** 📋 [testo esercitazione](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=esercitazione&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1) · 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=Ripassone%20full-stack%205F&c=5F&p=ripassone-5F&min=60&livelli=1&aiuto=1)
 - **Note:** Voto di processo (registro del processo) + verifica scritta a livelli.
+
+## Dati e vettori in Angular · 4E
+
+Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
+
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit#gid=0)
+- **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
+- **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit) · 📊 [foglio verifica (4F)](https://docs.google.com/spreadsheets/d/1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E/edit) · 🎛 [pannello verifica (4F)](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E)
+- **Studenti:** 02.4 Dati e vettori in Angular · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1scSzH8WSc29n3yUhiCZ-HdB-ZGrPxh6MR5FBP5jWk6E) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204E)
+- **Classroom:** 📋 [testo verifica](https://malizia-g.github.io/sistema-verifiche/docs/classroom.html?tipo=verifica&t=02.4%20Dati%20e%20vettori%20in%20Angular&c=4E&min=70&livelli=1&aiuto=1)
+- **Note:** Copia dell'UDA della 4F: stesso artefatto, stessa verifica, stesso documento di revisione. Nuovo solo il foglio con il registro del processo della 4E. Date e cartella Classroom da aggiungere.
