@@ -10,7 +10,8 @@ Unità didattiche: lezione (artefatto), lavoro in laboratorio, verifica e prepar
 
 Angular su StackBlitz: due componenti e imports (NG8001), proprietà con tipo e costruttore (TS2322), classe e istanze, interpolazione {{ }}, vettori (length, indici), @for con track nel DOM, componente figlio nel ciclo e @Input con [proprietà]; Git con branch e merge fast-forward. Quaderno con domande ● ◆ ★, prova finale Galvani Music Fest.
 
-- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit#gid=0)
+- **Piano:** dal 2026-12-15
+- **Lezione:** 🧪 [esercitazione](https://claude.ai/artifact/7B2sMmyPY8DPSHha3S3iKb) · 📈 [registro del processo](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit#gid=0) · 📁 [cartella Classroom](https://drive.google.com/drive/folders/18mS5ua4S9uMnqx7rUt1XIavyvp7KYeaDR-_tnMF_dH0q6pm33tvU-0hHErrMZaNuCslonz9n)
 - **Revisione:** 🔍 [documento di revisione (esercizi e verifica)](https://docs.google.com/document/d/1bLIZ9-jobc8iZiDzJYrcvWoopZpuciRHQhbj6fzOum4/edit)
 - **Docente:** 📊 [foglio correzioni](https://docs.google.com/spreadsheets/d/1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s/edit) · 🎛 [pannello](https://malizia-g.github.io/sistema-verifiche/docs/docente.html?v=1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s)
 - **Studenti:** 02.4 Dati e vettori in Angular · ✅ [verifica](https://malizia-g.github.io/sistema-verifiche/docs/?v=1y0C2HRIWJSs21W81FfuejN07UJKcsBG2WZU60I-CX_s) · 🖨 [foglio da stampare](https://malizia-g.github.io/sistema-verifiche/docs/foglio.html?t=02.4%20Dati%20e%20vettori%20in%20Angular%20%C2%B7%204E)
